@@ -19,7 +19,7 @@ A Java command-line utility built for **VIT (Vellore Institute of Technology)** 
 Requires **JDK 8+** installed on your system:
 
 ```bash
-git clone [https://github.com/Saatwikraj/VIT_CGPA.git](https://github.com/Saatwikraj/VIT_CGPA.git)
+git clone https://github.com/Saatwikraj/VIT_CGPA.git
 cd VIT_CGPA
 javac VitCgpaCalculator.java
 java VitCgpaCalculator
