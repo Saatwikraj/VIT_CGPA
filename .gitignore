@@ -1,0 +1,13 @@
+# Compiled Java class files
+*.class
+
+# Package files
+*.jar
+*.war
+
+# IDE & OS clutter
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
